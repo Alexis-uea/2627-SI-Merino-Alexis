@@ -7,7 +7,7 @@ Repositorio para la planificación, documentación, evidencias y entregables de 
 > - **Organización / empresa objetivo:** ⏳ **Pendiente de definir** — Aún no se ha seleccionado la empresa u organización (real o ficticia) con la que se trabajará el caso de estudio.
 > - **Modalidad de trabajo:** ⏳ Por confirmar (individual o grupal, máximo 3 personas).
 > - **Ejecución de actividades:** ⏸️ Ninguna actividad (1 a 9) ha sido ejecutada todavía.
-> - **Archivo de la guía:** Pendiente colocar el PDF original dentro de la carpeta [`guia/`](./guia/).
+> - **Archivo de la guía:** ✅ Guardado en [`guia/guia-practicas-01-seguridad-informatica.pdf`](./guia/guia-practicas-01-seguridad-informatica.pdf) (pendiente añadir el **Anexo 2** si corresponde).
 
 ---
 
@@ -184,7 +184,7 @@ El proyecto se organiza en **4 entregas incrementales** dentro de [`entregas/`](
 
 | Fase | Semanas | Entrega | Actividades / Hitos | Estado |
 | --- | :---: | :---: | --- | :---: |
-| **0. Preparación** | Previo | — | Guardar PDF en `guia/`, confirmar modalidad (individual/grupal) y **definir empresa real o ficticia** | ⏳ Pendiente |
+| **0. Preparación** | Previo | — | PDF guardado en `guia/` ✅ · Confirmar modalidad (individual/grupal), añadir Anexo 2 y **definir empresa real o ficticia** | ⏳ Pendiente |
 | **1. Contexto y activos** | 1–2 | Entrega 1 | Actividad 1: Caracterización, inventario, clasificación CID y diagrama general | ⬜ Sin iniciar |
 | **2. Fundamentos y estándares** | 3–4 | Entrega 1 | Actividad 2: Conceptos base, ISO 27001/27002, NIST, controles físicos/lógicos y tabla relacional | ⬜ Sin iniciar |
 | **3. Riesgos y amenazas** | 5–6 | Entrega 1 | Actividad 3: Amenazas, perfiles de atacantes, matriz de riesgos y priorización | ⬜ Sin iniciar |
@@ -203,7 +203,7 @@ El proyecto se organiza en **4 entregas incrementales** dentro de [`entregas/`](
 
 ```text
 2627-SI-Merino-Alexis/
-├── guia/                                     # Carpeta preparada para almacenar el PDF original de la Guía de Prácticas #01
+├── guia/                                     # PDF original de la Guía de Prácticas #01 (`guia-practicas-01-seguridad-informatica.pdf`)
 ├── entregas/
 │   ├── entrega-01-fundamentos-y-riesgos/     # Bloque 1: Actividades 1, 2 y 3
 │   │   ├── documento/                        # Informe de avance en formato UEA
@@ -236,7 +236,7 @@ El proyecto se organiza en **4 entregas incrementales** dentro de [`entregas/`](
 
 ## 9. Próximos pasos inmediatos
 
-1. **Colocar el archivo PDF original** de la guía dentro de la carpeta [`guia/`](./guia/).
+1. **~~Colocar el archivo PDF original de la guía~~** ✅ (`guia/guia-practicas-01-seguridad-informatica.pdf`). Colocar también el **Anexo 2** del bloque en [`guia/`](./guia/) si aplica.
 2. **Definir la empresa u organización (real o ficticia)** con la que se trabajará el caso de estudio (actividad 1.1).
 3. **Confirmar la modalidad** (individual o grupo de hasta 3 integrantes).
 4. **Confirmar herramientas disponibles** localmente (Draw.io, Cisco Packet Tracer, Wireshark, MySQL/PostgreSQL, OWASP ZAP/Burp, Docker/laboratorio OWASP, Wazuh, etc.) antes de iniciar la ejecución.
