@@ -207,14 +207,46 @@ El proyecto se organiza en **4 entregas incrementales** dentro de [`entregas/`](
 
 ```text
 2627-SI-Merino-Alexis/
-├── guia/                                     # PDF original de la Guía de Prácticas #01 (`guia-practicas-01-seguridad-informatica.pdf`)
+├── .agents/
+│   ├── rules/
+│   │   └── graphify.md                       # Regla de consulta al grafo de conocimiento
+│   └── workflows/
+│       └── graphify.md                       # Workflow de actualización del grafo
+├── graphify-out/                             # Memoria persistente del proyecto (Graphify)
+│   ├── wiki/                                 # Artículos wiki generados por comunidad/concepto
+│   ├── graph.json                            # Grafo de conocimiento estructurado
+│   ├── graph.html                            # Visualización interactiva del grafo
+│   ├── GRAPH_REPORT.md                       # Reporte resumen de comunidades y nodos clave
+│   ├── manifest.json                         # Manifiesto incremental
+│   └── cost.json                             # Registro de uso
+├── guia/
+│   └── guia-practicas-01-seguridad-informatica.pdf  # PDF oficial de la Guía de Prácticas #01
 ├── entregas/
-│   ├── entrega-01-fundamentos-y-riesgos/     # Bloque 1: Actividades 1, 2 y 3
-│   │   ├── documento/                        # Informe de avance en formato UEA
-│   │   ├── presentacion/                     # Diapositivas de apoyo para exponer
-│   │   ├── guion-video/                      # Guion cronometrado para grabar el video
-│   │   ├── evidencias/                       # Diagramas, matrices, scripts y capturas
-│   │   └── README.md
+│   ├── entrega-01-fundamentos-y-riesgos/     # Bloque 1: Actividades 1, 2 y 3 (Completada)
+│   │   ├── documento/
+│   │   │   ├── INFORME_AVANCE_01.md          # Informe formal en estructura oficial UEA
+│   │   │   ├── informe-entrega-01-upa-cm.md  # Versión extensa de respaldo
+│   │   │   ├── informe-entrega-01-upa-cm.pdf # Informe exportado en PDF
+│   │   │   ├── seccion-02-fundamentos-estandares-controles.md
+│   │   │   └── seccion-03-gestion-riesgos-amenazas.md
+│   │   ├── presentacion/
+│   │   │   ├── DIAPOSITIVAS_AVANCE_01.md     # 10 diapositivas Marp (16:9)
+│   │   │   └── presentacion-entrega-01-upa-cm.md
+│   │   ├── guion-video/
+│   │   │   ├── GUION_VIDEO_AVANCE_01.md      # Guion cronometrado (6:00 min, R-01)
+│   │   │   └── guion-video-entrega-01-upa-cm.md
+│   │   ├── evidencias/
+│   │   │   ├── 03_diagrama_general_entorno_inicial.md
+│   │   │   ├── 03_diagrama_general_entorno_inicial.drawio
+│   │   │   ├── 05_registro_procedencia_datos.md
+│   │   │   ├── contexto-base-uea.md
+│   │   │   ├── diagrama-entorno-upa-cm.mmd
+│   │   │   ├── diagrama-entorno-upa-cm.svg
+│   │   │   ├── inventario-activos-cid.csv
+│   │   │   ├── tabla-activo-amenaza-control.csv
+│   │   │   ├── matriz-riesgos-upa-cm.csv
+│   │   │   └── README.md
+│   │   └── README.md                         # Índice, rúbrica 10 pts y checklist Entrega 01
 │   ├── entrega-02-seguridad-web/             # Bloque 2: Actividad 4 (incremental)
 │   │   ├── documento/
 │   │   ├── presentacion/
@@ -233,7 +265,9 @@ El proyecto se organiza en **4 entregas incrementales** dentro de [`entregas/`](
 │       ├── guion-video/
 │       ├── evidencias/
 │       └── README.md
-└── README.md                                 # Análisis completo de la guía, estado del proyecto y hoja de ruta
+├── .gitattributes                            # Merge driver de Graphify
+├── .gitignore                                # Exclusiones temporales y caché local
+└── README.md                                 # Análisis de la guía, estado del proyecto y hoja de ruta
 ```
 
 ---
