@@ -1,0 +1,32 @@
+{
+  "README.md": {
+    "mtime": 1797643695.0566185,
+    "seen": 1797644280.8296885,
+    "ast_hash": "f57fc4f4699413c7707b04eb7c5dcc08",
+    "semantic_hash": "f57fc4f4699413c7707b04eb7c5dcc08"
+  },
+  "entregas/entrega-01-fundamentos-y-riesgos/README.md": {
+    "mtime": 1797643684.8615515,
+    "seen": 1797644280.8296986,
+    "ast_hash": "1bc27a13f1b66afc91b291ed30cb6975",
+    "semantic_hash": "1bc27a13f1b66afc91b291ed30cb6975"
+  },
+  "entregas/entrega-02-seguridad-web/README.md": {
+    "mtime": 1797643685.0949543,
+    "seen": 1797644280.8297029,
+    "ast_hash": "a85643b77f0da8c86eb3677534795740",
+    "semantic_hash": "a85643b77f0da8c86eb3677534795740"
+  },
+  "entregas/entrega-03-seguridad-bases-de-datos/README.md": {
+    "mtime": 1797643685.3380625,
+    "seen": 1797644280.8297055,
+    "ast_hash": "ada838e8fad928435fe75774bb096f75",
+    "semantic_hash": "ada838e8fad928435fe75774bb096f75"
+  },
+  "entregas/entrega-04-redes-y-propuesta-final/README.md": {
+    "mtime": 1797643685.468517,
+    "seen": 1797644280.829708,
+    "ast_hash": "d87db06da59dac6cb0be648c070ebaf4",
+    "semantic_hash": "d87db06da59dac6cb0be648c070ebaf4"
+  }
+}
