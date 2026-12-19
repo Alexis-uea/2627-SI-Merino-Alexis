@@ -2,11 +2,15 @@
 
 Repositorio para la planificación, documentación, evidencias y entregables de la **Guía de Prácticas #01** de la asignatura **Seguridad Informática** (`UEA-L-UFPTI-015`) de la **Universidad Estatal Amazónica (UEA)**.
 
-> **Estado del proyecto:** 🟡 **En planificación (actividades no iniciadas)**
+> **Estado del proyecto:** 🟢 **Entrega 01 completada (borrador documental listo para revisión)**
 >
-> - **Organización / empresa objetivo:** ⏳ **Pendiente de definir** — Aún no se ha seleccionado la empresa u organización (real o ficticia) con la que se trabajará el caso de estudio.
-> - **Modalidad de trabajo:** ⏳ Por confirmar (individual o grupal, máximo 3 personas).
-> - **Ejecución de actividades:** ⏸️ Ninguna actividad (1 a 9) ha sido ejecutada todavía.
+> - **Organización / caso de estudio:** ✅ **Universidad Pública Amazónica — Caso Modelo (`UPA-CM`)** *(anonimizado a partir de información pública de la UEA; equipo TIC supuesto de **10 especialistas** 🟣; sin contraseñas, datos personales, RUC, nombres de funcionarios ni diagramas internos reales)*. Trazabilidad de fuentes en [`entregas/entrega-01-fundamentos-y-riesgos/evidencias/contexto-base-uea.md`](./entregas/entrega-01-fundamentos-y-riesgos/evidencias/contexto-base-uea.md).
+> - **Convención de etiquetas de datos:** 🟢 público verificado · 🟣 generado · 🟢🟣 mixto · ⚪ juicio del analista.
+> - **Modalidad de trabajo:** ✅ **Grupal (3 integrantes):**
+>   - Alexis Efrain Merino Moya
+>   - Lilia Lucely Maya Enriquez
+>   - Cristian Paul Calva Abad
+> - **Ejecución de actividades:** Entrega 01 (**Actividades 1, 2 y 3**) ✅ lista para revisión · Entregas 02, 03 y 04 (**Actividades 4–9**) ⬜ sin iniciar.
 > - **Archivo de la guía:** ✅ Guardado en [`guia/guia-practicas-01-seguridad-informatica.pdf`](./guia/guia-practicas-01-seguridad-informatica.pdf) (pendiente añadir el **Anexo 2** si corresponde).
 
 ---
@@ -173,7 +177,7 @@ El proyecto se organiza en **4 entregas incrementales** dentro de [`entregas/`](
 
 | Entrega | Carpeta | Actividades de la guía | Enfoque | Estado |
 | --- | --- | --- | --- | :---: |
-| **Entrega 1** | [`entrega-01-fundamentos-y-riesgos/`](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | Actividades **1, 2 y 3** | Caracterización, activos, estándares, controles físicos/lógicos y gestión de riesgos | ⬜ Sin iniciar |
+| **Entrega 1** | [`entrega-01-fundamentos-y-riesgos/`](./entregas/entrega-01-fundamentos-y-riesgos/README.md) | Actividades **1, 2 y 3** | Caracterización (`UPA-CM`), activos CID, estándares, controles físicos/lógicos y riesgos | ✅ Completada (revisión) |
 | **Entrega 2** | [`entrega-02-seguridad-web/`](./entregas/entrega-02-seguridad-web/README.md) | Actividad **4** *(+ avance incremental)* | Arquitectura web, superficie de ataque, OWASP, laboratorio controlado y controles | ⬜ Sin iniciar |
 | **Entrega 3** | [`entrega-03-seguridad-bases-de-datos/`](./entregas/entrega-03-seguridad-bases-de-datos/README.md) | Actividad **5** *(+ avance incremental)* | Seguridad en BD, control de acceso, controles básicos, prevención SQLi y hardening | ⬜ Sin iniciar |
 | **Entrega 4** | [`entrega-04-redes-y-propuesta-final/`](./entregas/entrega-04-redes-y-propuesta-final/README.md) | Actividades **6, 7, 8 y 9** *(integración final)* | Redes LAN/Wi-Fi, tráfico/monitoreo, propuesta integral, informe final y video (10–15 min) | ⬜ Sin iniciar |
@@ -184,10 +188,10 @@ El proyecto se organiza en **4 entregas incrementales** dentro de [`entregas/`](
 
 | Fase | Semanas | Entrega | Actividades / Hitos | Estado |
 | --- | :---: | :---: | --- | :---: |
-| **0. Preparación** | Previo | — | PDF guardado en `guia/` ✅ · Confirmar modalidad (individual/grupal), añadir Anexo 2 y **definir empresa real o ficticia** | ⏳ Pendiente |
-| **1. Contexto y activos** | 1–2 | Entrega 1 | Actividad 1: Caracterización, inventario, clasificación CID y diagrama general | ⬜ Sin iniciar |
-| **2. Fundamentos y estándares** | 3–4 | Entrega 1 | Actividad 2: Conceptos base, ISO 27001/27002, NIST, controles físicos/lógicos y tabla relacional | ⬜ Sin iniciar |
-| **3. Riesgos y amenazas** | 5–6 | Entrega 1 | Actividad 3: Amenazas, perfiles de atacantes, matriz de riesgos y priorización | ⬜ Sin iniciar |
+| **0. Preparación** | Previo | — | PDF en `guia/` ✅ · Equipo (3) ✅ · Caso anonimizado `UPA-CM` ✅ · Etiquetas definidas ✅ · Pendiente: Anexo 2 (si aplica) | ✅ Completa |
+| **1. Contexto y activos** | 1–2 | Entrega 1 | Actividad 1: Caracterización, inventario (18 activos), CID y diagrama general (`.mmd`/`.svg`) | ✅ Completada |
+| **2. Fundamentos y estándares** | 3–4 | Entrega 1 | Actividad 2: Conceptos base, ISO 27001/27002/27005, NIST CSF 2.0, controles físicos/lógicos y tabla `TAC-01..12` | ✅ Completada |
+| **3. Riesgos y amenazas** | 5–6 | Entrega 1 | Actividad 3: 11 amenazas, 7 perfiles, matriz `5×5` (`R-01..R-12`) y priorización | ✅ Completada |
 | **4. Seguridad web** | 7–8 | Entrega 2 | Actividad 4: Arquitectura, superficie de ataque, análisis OWASP, laboratorio controlado y controles | ⬜ Sin iniciar |
 | **5. Seguridad en BD** | 9–10 | Entrega 3 | Actividad 5: Activos BD, control de acceso, controles básicos, prevención SQLi y controles avanzados | ⬜ Sin iniciar |
 | **6. Redes LAN e inalámbricas** | 11–12 | Entrega 4 | Actividad 6: Topología LAN, controles, diseño Wi-Fi seguro y comparativa insegura vs. segura | ⬜ Sin iniciar |

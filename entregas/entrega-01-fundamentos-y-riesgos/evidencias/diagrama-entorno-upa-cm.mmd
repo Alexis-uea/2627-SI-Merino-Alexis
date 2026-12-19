@@ -1,0 +1,64 @@
+flowchart TB
+    %% Diagrama general del entorno tecnologico — UPA-CM (Modelo academico anonimizado)
+    %% Etiquetas: [P] Publico verificado | [G] Generado | [M] Mixto | [J] Juicio del analista
+
+    subgraph EXT["Zona Externa / Internet [M]"]
+        USR_EXT["Estudiantes en linea / Ciudadanos / Autores [P]"]
+        CLOUD["Servicios en la Nube: Correo y Colaboracion M365 + Respaldo Offsite [M]"]
+        ISP["ISP / Enlace Internet Redundante [G]"]
+    end
+
+    subgraph PERIM["Perimetro de Seguridad (Propuesto) [G][J]"]
+        FW["Firewall Perimetral / NGFW + IPS + VPN Site-to-Site [G][J]"]
+        WAF["Reverse Proxy / WAF + HTTPS (TLS 1.3) [G][J]"]
+    end
+
+    subgraph DMZ["DMZ — Servicios Web Publicos [G]"]
+        WEB["Portal Institucional, Servicios por Perfil [P]<br/>y Portales Editoriales (Revistas / E-libros / Preprints) [M]"]
+        POSG["Portal de Posgrado / Transparencia (Entidad EP) [M]"]
+    end
+
+    subgraph CORE["Nucleo Interno — Matriz Principal (Simulado) [G]"]
+        SW_CORE["Switch Core L3 + VLANs + ACLs [G]"]
+        subgraph SRV["VLAN Servidores / Aplicaciones [G]"]
+            APP["Servidores de Aplicaciones: SGA/SIAD, EVA (Moodle), SIEVAL [M]"]
+            IAM["Servidor de Identidad / SSO / MFA / Restablecimiento [M][J]"]
+            DB["Bases de Datos: Academica, Editorial/Posgrado, Respaldos [M]"]
+            MON["Monitoreo Centralizado / SIEM / Logs + EDR (Propuesto) [G][J]"]
+        end
+    end
+
+    subgraph AREAS["Areas y Usuarios — Matriz [P][G]"]
+        ADM["VLAN Administrativa y Gobierno<br/>(Rectorado, Vicerrectorados, Financiero, TH, DBU) [M]"]
+        ACAD["VLAN Docencia, Investigacion y Laboratorios<br/>(Facultades, Decanatos, TIC - 10 esp.) [M]"]
+        BIB["VLAN Biblioteca y Wi-Fi Campus<br/>(SSID Institucional WPA2/WPA3 + Red Invitados) [M][J]"]
+        MOV["Dispositivos Moviles / BYOD (MDM Propuesto) [G][J]"]
+    end
+
+    subgraph SEDES["Sedes Desconcentradas y Centro Experimental [P]"]
+        SEDE1["Sede A (Norte) — Enlace VPN [M]"]
+        SEDE2["Sede B (Sur) — Enlace VPN [M]"]
+        CIPCA["Centro Experimental de Investigacion — Enlace VPN [M]"]
+    end
+
+    USR_EXT -->|HTTPS| ISP
+    ISP --> FW
+    FW --> WAF
+    FW <-->|TLS / SAML| CLOUD
+    WAF --> WEB
+    WAF --> POSG
+    WEB -->|Consultas filtradas| APP
+    POSG -->|API / TLS| APP
+    FW --> SW_CORE
+    SW_CORE --> APP
+    SW_CORE --> IAM
+    APP --> DB
+    APP <--> IAM
+    SW_CORE --> MON
+    SW_CORE --> ADM
+    SW_CORE --> ACAD
+    SW_CORE --> BIB
+    BIB -.->|Wi-Fi Invitados aislado| MOV
+    SEDE1 <-->|VPN IPsec| FW
+    SEDE2 <-->|VPN IPsec| FW
+    CIPCA <-->|VPN IPsec| FW

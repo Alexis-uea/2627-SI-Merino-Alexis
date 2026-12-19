@@ -1,0 +1,153 @@
+<mxfile host="app.diagrams.net" modified="2026-12-18T21:25:30.000Z" agent="Antigravity" version="24.0.0" type="device">
+  <diagram id="upa-cm-inicial" name="Entorno Inicial UPA-CM">
+    <mxGraphModel dx="1280" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="820" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- Encabezado -->
+        <mxCell id="hdr" value="Diagrama General del Entorno Inicial — UPA-CM (Actividad 1.5)&lt;br&gt;&lt;font style=&quot;font-size:11px;font-weight:normal;&quot;&gt;Modelo académico, no representa la red real&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#0f4c5c;strokeColor=#0f4c5c;fontColor=#ffffff;fontSize=16;fontStyle=1;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="20" y="16" width="1160" height="58" as="geometry"/>
+        </mxCell>
+
+        <!-- Zona Externa / Internet -->
+        <mxCell id="z_ext" value="SALIDA A INTERNET Y USUARIOS EXTERNOS" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e0f2fe;strokeColor=#0284c7;strokeWidth=1.5;dashed=1;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontStyle=1;fontSize=11;fontColor=#0c4a6e;" vertex="1" parent="1">
+          <mxGeometry x="20" y="88" width="1160" height="96" as="geometry"/>
+        </mxCell>
+        <mxCell id="usr_ext" value="&lt;b&gt;Usuarios externos 🟢&lt;/b&gt;&lt;br&gt;Estudiantes en línea · Ciudadanos · Autores" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0284c7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="50" y="116" width="310" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="isp" value="&lt;b&gt;Salida a Internet (ISP) 🟣&lt;/b&gt;&lt;br&gt;Enlace principal (sin redundancia formal)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0284c7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="445" y="116" width="310" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="cloud" value="&lt;b&gt;Servicios en la nube 🟢🟣&lt;/b&gt;&lt;br&gt;Correo / M365 / Teams" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0284c7;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="840" y="116" width="310" height="52" as="geometry"/>
+        </mxCell>
+
+        <!-- Perimetro -->
+        <mxCell id="z_perim" value="PERÍMETRO DE SEGURIDAD (EXISTENTE vs. NO EXISTE)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef9c3;strokeColor=#ca8a04;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontStyle=1;fontSize=11;fontColor=#713f12;" vertex="1" parent="1">
+          <mxGeometry x="20" y="200" width="1160" height="92" as="geometry"/>
+        </mxCell>
+        <mxCell id="fw_ex" value="&lt;b&gt;✅ Firewall perimetral básico (EXISTENTE) 🟣&lt;/b&gt;&lt;br&gt;Filtrado básico de puertos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#15803d;strokeWidth=1.5;fontColor=#14532d;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="50" y="228" width="340" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="no_waf" value="&lt;b&gt;❌ NO EXISTE: WAF / Proxy inverso 🟣⚪&lt;/b&gt;&lt;br&gt;Sin filtrado OWASP en capa 7" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;strokeWidth=1.5;dashed=1;fontColor=#7f1d1d;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="430" y="228" width="340" height="48" as="geometry"/>
+        </mxCell>
+        <mxCell id="no_ids" value="&lt;b&gt;❌ NO EXISTE: IDS / IPS perimetral 🟣⚪&lt;/b&gt;&lt;br&gt;Sin detección/prevención de intrusos" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;strokeWidth=1.5;dashed=1;fontColor=#7f1d1d;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="810" y="228" width="340" height="48" as="geometry"/>
+        </mxCell>
+
+        <!-- DMZ -->
+        <mxCell id="z_dmz" value="ZONA WEB PÚBLICA (DMZ SIMULADA) 🟣" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffedd5;strokeColor=#ea580c;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontStyle=1;fontSize=11;fontColor=#7c2d12;" vertex="1" parent="1">
+          <mxGeometry x="20" y="308" width="1160" height="82" as="geometry"/>
+        </mxCell>
+        <mxCell id="web_pub" value="&lt;b&gt;Aplicaciones Web Públicas (HTTPS básico) 🟢🟣&lt;/b&gt;&lt;br&gt;Portal institucional · Servicios por perfil · RACYT · E-libros · PrePrint · Portal de posgrado/transparencia" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#ea580c;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="170" y="334" width="860" height="44" as="geometry"/>
+        </mxCell>
+
+        <!-- Red LAN Interna -->
+        <mxCell id="z_lan" value="RED LAN INTERNA — MATRIZ (SEGMENTACIÓN PARCIAL / PLANA) 🟣" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f1f5f9;strokeColor=#475569;strokeWidth=1.5;verticalAlign=top;align=left;spacingLeft=12;spacingTop=6;fontStyle=1;fontSize=11;fontColor=#0f172a;" vertex="1" parent="1">
+          <mxGeometry x="20" y="406" width="1160" height="330" as="geometry"/>
+        </mxCell>
+        <mxCell id="sw" value="&lt;b&gt;Switch Principal / Switches de Acceso 🟣&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#334155;strokeColor=#0f172a;fontColor=#ffffff;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="50" y="436" width="600" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="no_vlan" value="&lt;b&gt;❌ NO EXISTE: VLANs estrictas, ACLs ni Port Security 🟣⚪&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;strokeWidth=1.5;dashed=1;fontColor=#7f1d1d;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="680" y="436" width="470" height="36" as="geometry"/>
+        </mxCell>
+
+        <!-- Usuarios y Areas -->
+        <mxCell id="z_areas" value="USUARIOS Y ÁREAS 🟢🟣" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#64748b;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontStyle=1;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="45" y="488" width="350" height="230" as="geometry"/>
+        </mxCell>
+        <mxCell id="adm" value="&lt;b&gt;Administrativa y Gobierno 🟢&lt;/b&gt;&lt;br&gt;Rectorado · Vicerrectorados · Financiero · TH · DBU" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#475569;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="60" y="518" width="320" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="acad" value="&lt;b&gt;Académica y TIC 🟢🟣&lt;/b&gt;&lt;br&gt;Facultades · Labs · Equipo TIC (10 esp. 🟣)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#475569;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="60" y="582" width="320" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="bib" value="&lt;b&gt;Biblioteca General 🟢&lt;/b&gt;&lt;br&gt;Estaciones y acceso estudiantil" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#475569;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="60" y="646" width="320" height="52" as="geometry"/>
+        </mxCell>
+
+        <!-- Wi-Fi -->
+        <mxCell id="z_wifi" value="RED WI-FI (CAMPUS / BIBLIOTECA) 🟢🟣" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#0284c7;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontStyle=1;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="415" y="488" width="290" height="230" as="geometry"/>
+        </mxCell>
+        <mxCell id="ap" value="&lt;b&gt;Puntos de Acceso Wi-Fi 🟢🟣&lt;/b&gt;&lt;br&gt;PSK / sin aislamiento estricto" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f9ff;strokeColor=#0284c7;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="435" y="520" width="250" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="mov" value="&lt;b&gt;Dispositivos móviles / BYOD 🟣&lt;/b&gt;&lt;br&gt;Laptops, tablets y smartphones" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff7ed;strokeColor=#ea580c;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="435" y="584" width="250" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="no_8021x" value="&lt;b&gt;❌ NO EXISTE: 802.1X / WPA3-Ent.&lt;/b&gt;&lt;br&gt;ni VLAN invitados aislada 🟣⚪" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;strokeWidth=1.5;dashed=1;fontColor=#7f1d1d;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="435" y="648" width="250" height="50" as="geometry"/>
+        </mxCell>
+
+        <!-- Servidores y Bases de Datos -->
+        <mxCell id="z_srv" value="SERVIDORES, IDENTIDAD Y BASES DE DATOS 🟣" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#15803d;verticalAlign=top;align=left;spacingLeft=10;spacingTop=4;fontStyle=1;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="725" y="488" width="430" height="230" as="geometry"/>
+        </mxCell>
+        <mxCell id="app" value="&lt;b&gt;Servidores de Aplicaciones 🟢🟣&lt;/b&gt;&lt;br&gt;SGA/SIAD · EVA · SITIC · SIEVAL" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#16a34a;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="742" y="518" width="192" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="iam" value="&lt;b&gt;Identidad / Auth 🟢🟣&lt;/b&gt;&lt;br&gt;SSO / LDAP / Reset clave" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0fdf4;strokeColor=#16a34a;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="948" y="518" width="192" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="db" value="&lt;b&gt;Bases de Datos 🟢🟣&lt;/b&gt;&lt;br&gt;BD Académica · Editorial / EP" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fef2f2;strokeColor=#dc2626;fontSize=10.5;" vertex="1" parent="1">
+          <mxGeometry x="742" y="582" width="192" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="no_mfa" value="&lt;b&gt;❌ NO EXISTE: MFA obligatorio 🟣⚪&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;dashed=1;fontColor=#7f1d1d;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="948" y="582" width="192" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="no_edr" value="&lt;b&gt;❌ NO EXISTE: EDR / SIEM / Logs centralizados 🟣⚪&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;dashed=1;fontColor=#7f1d1d;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="742" y="646" width="192" height="52" as="geometry"/>
+        </mxCell>
+        <mxCell id="no_bkp" value="&lt;b&gt;❌ NO EXISTE: Respaldo 3-2-1 inmutable 🟣⚪&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;dashed=1;fontColor=#7f1d1d;fontSize=10;" vertex="1" parent="1">
+          <mxGeometry x="948" y="646" width="192" height="52" as="geometry"/>
+        </mxCell>
+
+        <!-- Leyenda -->
+        <mxCell id="legend" value="&lt;b&gt;Leyenda:&lt;/b&gt; 🟢 Público verificado · 🟣 Generado · 🟢🟣 Mixto · ⚪ Juicio del analista · &lt;font color=&quot;#15803d&quot;&gt;✅ Control existente&lt;/font&gt; · &lt;font color=&quot;#b91c1c&quot;&gt;❌ Control NO existente&lt;/font&gt; · &lt;i&gt;Modelo académico, no representa la red real.&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;fontSize=10.5;align=center;" vertex="1" parent="1">
+          <mxGeometry x="20" y="750" width="1160" height="44" as="geometry"/>
+        </mxCell>
+
+        <!-- Conexiones -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#334155;strokeWidth=1.6;" edge="1" parent="1" source="usr_ext" target="isp">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#334155;strokeWidth=1.6;" edge="1" parent="1" source="isp" target="fw_ex">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#334155;strokeWidth=1.4;startArrow=classic;" edge="1" parent="1" source="fw_ex" target="cloud">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#ea580c;strokeWidth=1.6;" edge="1" parent="1" source="fw_ex" target="web_pub">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#15803d;strokeWidth=1.6;" edge="1" parent="1" source="fw_ex" target="sw">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#475569;strokeWidth=1.4;" edge="1" parent="1" source="sw" target="adm">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#0284c7;strokeWidth=1.4;" edge="1" parent="1" source="sw" target="ap">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#0284c7;strokeWidth=1.4;dashed=1;" edge="1" parent="1" source="ap" target="mov">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#16a34a;strokeWidth=1.6;" edge="1" parent="1" source="sw" target="app">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#dc2626;strokeWidth=1.6;" edge="1" parent="1" source="app" target="db">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;strokeColor=#16a34a;strokeWidth=1.4;startArrow=classic;" edge="1" parent="1" source="app" target="iam">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

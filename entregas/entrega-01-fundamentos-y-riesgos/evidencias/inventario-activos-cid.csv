@@ -1,0 +1,19 @@
+﻿ID;Categoría;Activo de información;Ubicación / Ámbito;Propietario lógico;C (1-3);I (1-3);D (1-3);Total (3-9);Criticidad;Etiqueta
+ACT-01;Equipos informáticos;Estaciones de trabajo administrativas (rectorado, financiero, TH, DBU);Matriz y sedes;Dirección TIC / Áreas administrativas;2;2;3;7;Alto;🟢🟣
+ACT-02;Equipos informáticos;Equipos de laboratorios académicos y docentes;Matriz y sedes;Facultades / Dirección TIC;1;2;2;5;Moderado;🟢🟣
+ACT-03;Servidores;Servidores de aplicaciones académicas e internas (virtualizados);Centro de datos (simulado);Dirección TIC (Infraestructura);3;3;3;9;Crítico;🟣
+ACT-04;Servidores;Servidores web públicos en DMZ (portal institucional y editorial);DMZ (simulada);Dirección TIC (Sistemas/Web);2;2;3;7;Alto;🟢🟣
+ACT-05;Bases de datos;Base de datos académica principal (SGA/SIAD: matrículas, notas, expedientes);VLAN Servidores;Dirección TIC (Bases de datos);3;3;3;9;Crítico;🟢🟣
+ACT-06;Bases de datos;Bases de datos editoriales, posgrado y respaldos locales;VLAN Servidores;Editorial / Entidad EP / TIC;2;3;2;7;Alto;🟢🟣
+ACT-07;Aplicaciones web;Sistema de gestión académica y aula virtual (SGA/SIAD y EVA/Moodle);Web / Servidores internos;Vicerrectorado Académico / TIC;3;3;3;9;Crítico;🟢🟣
+ACT-08;Aplicaciones web;Sistemas internos de gestión y evaluación (SITIC, SIEVAL, Mesa de Ayuda);Red interna / Web;Dirección TIC;2;3;2;7;Alto;🟢🟣
+ACT-09;Aplicaciones web;Portales de publicación científica (RACYT, E-libros, PrePrint);DMZ / Web pública;Decanato de Investigación / Editorial;1;3;2;6;Moderado;🟢🟣
+ACT-10;Aplicaciones web;Portal de posgrado, inscripciones y transparencia (UEA-EP modelo);DMZ / Web pública;Entidad EP (Posgrado);2;2;3;7;Alto;🟢🟣
+ACT-11;Sistemas de autenticación;Servicio de identidad institucional, SSO, LDAP/AD y restablecimiento de clave;VLAN Servidores;Dirección TIC (Identidad/Seguridad);3;3;3;9;Crítico;🟢🟣
+ACT-12;Información sensible;Datos personales, becas, fichas socioeconómicas y psicología (DBU / TH);BD y archivos cifrados;DBU / Talento Humano;3;3;2;8;Crítico;🟢🟣
+ACT-13;Información sensible;Registros financieros, presupuesto, POA/PAC y nómina;BD / Archivos internos;Dirección Financiera;3;3;2;8;Crítico;🟢🟣
+ACT-14;Redes LAN e inalámbricas;Red LAN segmentada (router, switch core, switches de acceso, VPN sedes);Matriz y sedes;Dirección TIC (Redes);2;3;3;8;Crítico;🟣
+ACT-15;Redes LAN e inalámbricas;Red inalámbrica de campus y Biblioteca General (corporativa e invitados);Matriz y sedes;Dirección TIC / Biblioteca;2;2;2;6;Moderado;🟢🟣
+ACT-16;Dispositivos móviles;Tablets, laptops y smartphones institucionales o BYOD de docentes/directivos;Campus / Externo;Usuarios / Dirección TIC;2;1;2;5;Moderado;🟣
+ACT-17;Servicios en la nube;Correo electrónico institucional y colaboración (suite M365/Teams);Nube SaaS;Dirección TIC / Todos los usuarios;3;2;3;8;Crítico;🟢🟣
+ACT-18;Servicios en la nube;Respaldos externos cifrados en la nube (copia offsite 3-2-1);Nube / Bóveda externa;Dirección TIC (Bases de datos);3;3;2;8;Crítico;🟣
